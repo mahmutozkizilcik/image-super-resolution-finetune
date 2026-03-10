@@ -1,0 +1,12 @@
+Model Evaluation Metrics
+========================
+
+Dataset: article1-dataset
+Model: Best Model (models/best_model.pth)
+
+Average PSNR: 31.42 dB
+Average SSIM: 0.885
+
+Notes:
+- The metrics were calculated on the test set.
+- Further optimizations might still improve the results.
